@@ -1,9 +1,7 @@
 <!--
   ══════════════════════════════════════════════════════════════
-  需要你替换的占位内容（共 2 处）：
-    1. 搜索 REPLACE_QQ        → 你的 QQ 号
-    2. 搜索 REPLACE_BILIBILI  → 你的哔哩哔哩 UID（个人空间 id，不是主页完整链接）
-  替换完成后本段注释不会显示在主页上。
+  占位内容已全部替换完毕。
+  联系方式统一在下方「📮 联系我」与顶部徽章两处维护，改动时记得同步。
   ══════════════════════════════════════════════════════════════
 -->
 
@@ -19,8 +17,8 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-INORACLE-181717?logo=github&logoColor=white&style=flat-square)](https://github.com/INORACLE)
 [![Email](https://img.shields.io/badge/Email-qwer2721451793%40outlook.com-2F6F4E?logo=gmail&logoColor=white&style=flat-square)](mailto:qwer2721451793@outlook.com)
-[![QQ](https://img.shields.io/badge/QQ-REPLACE_QQ-12B7F3?logo=tencentqq&logoColor=white&style=flat-square)](https://wpa.qq.com/msgrd?v=3&uin=REPLACE_QQ&site=qq&menu=yes)
-[![Bilibili](https://img.shields.io/badge/Bilibili-REPLACE_BILIBILI-00A1D6?logo=bilibili&logoColor=white&style=flat-square)](https://space.bilibili.com/REPLACE_BILIBILI)
+[![QQ](https://img.shields.io/badge/QQ-2721451793-12B7F3?logo=tencentqq&logoColor=white&style=flat-square)](https://wpa.qq.com/msgrd?v=3&uin=2721451793&site=qq&menu=yes)
+[![Bilibili](https://img.shields.io/badge/Bilibili-%E6%9A%AE%E6%9A%AE%E4%BD%91%E6%9C%9D%E6%9C%9D-00A1D6?logo=bilibili&logoColor=white&style=flat-square)](https://space.bilibili.com/392813249)
 
 </div>
 
@@ -101,7 +99,11 @@
 
 合作、问题反馈、或者单纯想聊聊 Minecraft 服务器运维，都欢迎来信 ✉️
 
-**[qwer2721451793@outlook.com](mailto:qwer2721451793@outlook.com)**
+| | |
+| :-- | :-- |
+| ✉️ 邮箱 | [qwer2721451793@outlook.com](mailto:qwer2721451793@outlook.com) |
+| 🐧 QQ | [2721451793](https://wpa.qq.com/msgrd?v=3&uin=2721451793&site=qq&menu=yes) |
+| 📺 哔哩哔哩 | [暮暮佑朝朝](https://space.bilibili.com/392813249) |
 
 ---
 
